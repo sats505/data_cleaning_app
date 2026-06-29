@@ -1,0 +1,33 @@
+2026-06-29 21:27:58,628 - INFO - ============================================================
+2026-06-29 21:27:58,631 - INFO - ============================================================
+2026-06-29 21:38:10,875 - INFO - [INFO] Generating 56 rows of sample data...
+2026-06-29 21:38:10,917 - INFO - [OK] Sample data generated: C:\Users\shata\data\projects\data_cleaning_app\data\sample\sample_data_20260629_213810.csv
+2026-06-29 21:38:10,917 - INFO -      Shape: 71 rows, 11 columns
+2026-06-29 21:38:10,917 - INFO -      Contains: missing values, duplicates, outliers, inconsistent formatting
+2026-06-29 21:38:14,966 - INFO - ============================================================
+2026-06-29 21:38:14,967 - INFO - STARTING DATA PROCESSING
+2026-06-29 21:38:14,988 - INFO - ============================================================
+2026-06-29 21:38:15,031 - INFO - [OK] Loaded: sample_data_20260629_213810.csv (71 rows, 11 cols)
+2026-06-29 21:38:15,032 - INFO - [INFO] Starting data cleaning...
+2026-06-29 21:38:15,039 - INFO -    [OK] Standardized dates in 'Date'
+2026-06-29 21:38:15,063 - INFO -    [FIX] Filled 2 missing values in 'Category' with 'Computers'
+2026-06-29 21:38:15,065 - INFO -    [FIX] Filled 2 missing values in 'Region' with 'Europe'
+2026-06-29 21:38:15,067 - INFO -    [FIX] Filled 2 missing values in 'Quantity' with '10.0'
+2026-06-29 21:38:15,073 - INFO -    [FIX] Fixed 2 negative quantities
+2026-06-29 21:38:15,082 - INFO -    [FIX] Capped 1 outliers in 'UnitPrice'
+2026-06-29 21:38:15,086 - INFO -    [FIX] Capped 2 outliers in 'Temp_Column'
+2026-06-29 21:38:15,087 - INFO -    [FIX] Removed useless columns: ['Extra_Notes', 'Temp_Column']
+2026-06-29 21:38:15,088 - INFO -    [OK] Added 'TotalAmount' column
+2026-06-29 21:38:15,090 - INFO -    [OK] Added time dimensions: Year, Month, DayOfWeek
+2026-06-29 21:38:15,090 - INFO - [OK] Cleaning complete! Final shape: (71, 13)
+2026-06-29 21:38:15,094 - INFO - [INFO] Generating HTML report...
+2026-06-29 21:38:17,440 - INFO - [OK] HTML report saved: C:\Users\shata\data\projects\data_cleaning_app\data\output\sample_data_20260629_213810_report_20260629_213815.html
+2026-06-29 21:38:17,441 - INFO - [INFO] Generating Excel report...
+2026-06-29 21:38:17,941 - INFO - [OK] Excel report saved: C:\Users\shata\data\projects\data_cleaning_app\data\output\sample_data_20260629_213810_report_20260629_213815.xlsx
+2026-06-29 21:38:17,943 - INFO - ============================================================
+2026-06-29 21:38:17,943 - INFO - PROCESSING COMPLETE!
+2026-06-29 21:38:17,943 - INFO - ============================================================
+2026-06-29 21:38:17,944 - INFO - Cleaned data: C:\Users\shata\data\projects\data_cleaning_app\data\output\sample_data_20260629_213810_cleaned_20260629_213815.csv
+2026-06-29 21:38:17,944 - INFO - HTML Report: C:\Users\shata\data\projects\data_cleaning_app\data\output\sample_data_20260629_213810_report_20260629_213815.html
+2026-06-29 21:38:17,944 - INFO - Excel Report: C:\Users\shata\data\projects\data_cleaning_app\data\output\sample_data_20260629_213810_report_20260629_213815.xlsx
+2026-06-29 21:38:17,944 - INFO - Cleaning log: C:\Users\shata\data\projects\data_cleaning_app\data\output\sample_data_20260629_213810_log_20260629_213815.json

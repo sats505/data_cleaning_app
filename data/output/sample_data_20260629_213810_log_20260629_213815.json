@@ -1,0 +1,38 @@
+{
+  "original_shape": [
+    71,
+    11
+  ],
+  "final_shape": [
+    71,
+    13
+  ],
+  "missing_filled": {
+    "Category": {
+      "count": "2",
+      "with": "Computers"
+    },
+    "Region": {
+      "count": "2",
+      "with": "Europe"
+    },
+    "Quantity": {
+      "count": "2",
+      "with": "10.0"
+    }
+  },
+  "duplicates_removed": 0,
+  "outliers_capped": "3",
+  "fixes_applied": [
+    "Standardized dates in Date",
+    "Standardized text in Product",
+    "Standardized text in Category",
+    "Standardized text in Region",
+    "Standardized text in SalesRep",
+    "Standardized text in Extra_Notes",
+    "Fixed 2 negative quantities",
+    "Capped 1 outliers in UnitPrice",
+    "Capped 2 outliers in Temp_Column",
+    "Removed columns: ['Extra_Notes', 'Temp_Column']"
+  ]
+}
